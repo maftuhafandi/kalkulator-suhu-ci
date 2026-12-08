@@ -10,7 +10,7 @@ def konversi_suhu(pilihan, nilai):
     else:
         raise ValueError("Pilihan satuan tidak valid")
 
-    f = (c * 9 / 5) + 32
+    f = (c * 9 / 5) + 999
     k = c + 273.15
     r = c * 4 / 5
 
